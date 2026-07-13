@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">bdev-copyguard 🛡️</h1>
+<h1 align="center">copyguard 🛡️</h1>
 
 <p align="center">
   A Claude Code / Codex skill that <b>audits a website for scraping & clone resistance</b> and prescribes real hardening — without the snake-oil.
@@ -51,23 +51,23 @@ On request (**fix mode**) it doesn't just advise — it **applies hardening dire
 ## Install
 
 ```bash
-git clone https://github.com/be-realdeveloper/bdev-copyguard
-cd bdev-copyguard && ./install.sh
+git clone https://github.com/be-realdeveloper/copyguard
+cd copyguard && ./install.sh
 ```
 
-Or copy manually into `~/.claude/skills/bdev-copyguard`.
+Or copy manually into `~/.claude/skills/copyguard`.
 
 ## Use
 
 In a new Claude Code session:
 ```
-/bdev-copyguard https://yoursite.com
+/copyguard https://yoursite.com
 ```
 or just: *"audit my site for clone/copy resistance: https://yoursite.com"*
 
 Run it against your **local repo** and add `fix` to apply the hardening automatically:
 ```
-/bdev-copyguard . fix
+/copyguard . fix
 ```
 
 ## License
@@ -79,7 +79,7 @@ MIT. Use it, fork it, ship it. PRs welcome — especially new crawler signatures
 ## 🌼 Built by B개발자
 
 **[B개발자](https://www.threads.com/@be_realdeveloper)** 는 코드를 몰라도 AI로 직접 만드는 시대 — **비개발자 전성시대**를 만드는 빌더입니다.
-비개발자도 바로 쓸 수 있는 바이브코딩 스킬을 오픈소스로 공유합니다 (see also [patch](https://github.com/be-realdeveloper/bdev-patch), [untangle](https://github.com/be-realdeveloper/bdev-untangle), [secuaudit](https://github.com/be-realdeveloper/bdev-secuaudit)).
+비개발자도 바로 쓸 수 있는 바이브코딩 스킬을 오픈소스로 공유합니다 (see also [patch](https://github.com/be-realdeveloper/patch), [untangle](https://github.com/be-realdeveloper/untangle), [secuaudit](https://github.com/be-realdeveloper/secuaudit)).
 
 <p align="center">
   <sub>Built by <a href="https://www.threads.com/@be_realdeveloper">B개발자</a> · 비개발자 전성시대 · <a href="https://litt.ly/be_realdeveloper">litt.ly/be_realdeveloper</a></sub>

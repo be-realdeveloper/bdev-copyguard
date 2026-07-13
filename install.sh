@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# bdev-copyguard — install the skill into Claude Code (and Codex if present).
+# copyguard — install the skill into Claude Code (and Codex if present).
 set -euo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 CLAUDE_HOME="${CLAUDE_HOME:-$HOME/.claude}"
@@ -17,6 +17,6 @@ install_one() {
 }
 
 if command -v claude >/dev/null 2>&1 || [ -d "$CLAUDE_HOME" ]; then
-  install_one "$REPO/.claude/skills/bdev-copyguard" "$CLAUDE_HOME/skills/bdev-copyguard"
+  install_one "$REPO/.claude/skills/copyguard" "$CLAUDE_HOME/skills/copyguard"
 fi
-echo "done. New Claude session: /bdev-copyguard <url>"
+echo "done. New Claude session: /copyguard <url>"
